@@ -12,7 +12,7 @@ int main()
 {
     const int MAX_SIZE = 1000;
     char tekst[MAX_SIZE];
-
+    
     cin.getline(tekst, MAX_SIZE);
 
 
@@ -33,4 +33,5 @@ int main()
         }
     
     return 0;
+}
 }
